@@ -7,7 +7,13 @@ const lenis = new Lenis({
   wheelMultiplier: 1.4,
 })
 
+<<<<<<< Updated upstream
 
 document.fonts.ready.then(() => {
   new Menu()
 })
+=======
+document.fonts.ready.then(() => {
+  new Menu()
+})
+>>>>>>> Stashed changes
