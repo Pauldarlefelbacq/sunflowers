@@ -1,19 +1,17 @@
 import Lenis from 'lenis'
 import Menu from './scripts/menu.js'
+import { splitText } from './scripts/splitText.js';
 
 const lenis = new Lenis({
   autoRaf: true,
   duration: 1.2,
   wheelMultiplier: 1.4,
 })
-
-<<<<<<< Updated upstream
+const textSplit = document.querySelectorAll('.split-text');
 
 document.fonts.ready.then(() => {
-  new Menu()
+  new Menu();
+  textSplit.forEach(txt => {
+    splitText(txt)
+  });
 })
-=======
-document.fonts.ready.then(() => {
-  new Menu()
-})
->>>>>>> Stashed changes
