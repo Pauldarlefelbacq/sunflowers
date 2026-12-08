@@ -2,12 +2,14 @@ import Lenis from 'lenis'
 import Menu from './scripts/menu.js'
 import { splitText } from './scripts/splitText.js';
 import { heroParalax } from './scripts/heroParallax.js';
+import Gallery from './scripts/gallery.js'
 
 const lenis = new Lenis({
   autoRaf: true,
   duration: 1.2,
   wheelMultiplier: 1.4,
 })
+window.lenis = lenis 
 const textSplit = document.querySelectorAll('.split-text');
 
 document.fonts.ready.then(() => {
@@ -16,6 +18,8 @@ document.fonts.ready.then(() => {
   textSplit.forEach(txt => {
     splitText(txt)
   });
+
+  const gallery = new Gallery(document.querySelector('.gallery'))
+  gallery.start()
 })
 
-const gallery = new Gallery(document.querySelector('.gallery'))

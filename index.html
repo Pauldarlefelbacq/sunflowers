@@ -52,31 +52,27 @@
         </div>
       </section>
 
-      <section class="max-w-svw">
-        <div class="flex">
-          <span class="flex-1">
-            <img
-              src="./src/assets/img1.png"
-              alt=""
-              class=""
-            >
-          </span>
-          <span class="flex-1">
-            <img
-              src="./src/assets/img2.png"
-              alt=""
-              class=""
-            >
-          </span>
-          <span class="flex-1">
-            <img
-              src="./src/assets/img3.png"
-              alt=""
-              class=""
-            >
-          </span>
+      <section class="gallery section">
+        <div class="gallery__empty--big fixed w-screen h-screen inset-0 z-10 pointer-events-none *:absolute *:inset-0 *:pointer-events-auto"></div>
+        <div class="fixed w-screen h-screen inset-0 flex flex items-end gap-10 p-container z-10 pointer-events-none">
+          <div class="gallery__empty--small aspect-[450/300] w-[7%] pointer-events-none *:pointer-events-auto cursor-pointer"></div>
+          <div class="gallery__empty--small aspect-[450/300] w-[7%] pointer-events-none *:pointer-events-auto cursor-pointer"></div>
+          <div class="gallery__empty--small aspect-[450/300] w-[7%] pointer-events-none *:pointer-events-auto cursor-pointer"></div>
+        </div>
+        <div class="-container -grid gap-y-grid">
+          <div class="gallery__item col-span-full s:col-span-4 relative aspect-[450/300] cursor-pointer">
+            <img src="/src/assets/img1.png" class="size-full object-cover" alt="background" />
+          </div>
+          <div class="gallery__item col-span-full s:col-span-4 relative aspect-[450/300] cursor-pointer">
+            <img src="/src/assets/img2.png" class="size-full object-cover" alt="background" />
+          </div>
+          <div class="gallery__item col-span-full s:col-span-4 relative aspect-[450/300] cursor-pointer">
+            <img src="/src/assets/img3.png" class="size-full object-cover" alt="background" />
+          </div>
         </div>
       </section>
+
+
       <section class="h-svh">
         <div class="-container -grid gap-y-[2rem] text-black max-w-fit mx-auto">
           <div class="col-span-full s:col-span-2 flex flex-col justify-between gap-y-10 s:gap-y-100">
