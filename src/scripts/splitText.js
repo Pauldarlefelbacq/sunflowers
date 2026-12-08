@@ -18,7 +18,7 @@ export function splitText(txt) {
                 scrollTrigger: {
                     trigger: txt,
                     start: "top 95%",
-                    markers: true
+                    // markers: true
                 }
             });
         }
