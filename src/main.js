@@ -17,3 +17,5 @@ document.fonts.ready.then(() => {
     splitText(txt)
   });
 })
+
+const gallery = new Gallery(document.querySelector('.gallery'))
