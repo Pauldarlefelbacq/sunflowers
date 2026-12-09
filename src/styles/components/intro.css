@@ -4,7 +4,7 @@
   height: 100svh;
   overflow: hidden;
   /* je suis un changement */
-  background-image: repeating-linear-gradient(36deg, rgba(255,255,255, 0.1), rgba(255,255,255, 0.1) 1px, transparent 0px, transparent 2px);
+  /* background-image: repeating-linear-gradient(36deg, rgba(255,255,255, 0.1), rgba(255,255,255, 0.1) 1px, transparent 0px, transparent 2px); */
 }
 
 .intro__content {

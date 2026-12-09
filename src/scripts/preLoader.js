@@ -35,50 +35,41 @@ export function preLoader(lenis){
             })
         }
     });
-    // SplitText.create('.intro__text', {
-    //     type: 'words',
-    //     mask: 'words',
-    //     onSplit(self) {
-    //         gsap.from(self.words,  {
-    //             duration: 0.2,
-    //             y: 100,
-    //             autoAlpha: 0,
-    //             ease: 'power2.out',
-    //             stagger: 0.035
-    //         })
-    //     }
-    // });
 
     SplitText.create('.intro__text', {
-        type: 'lines',
-        mask: 'lines',
-        autoSplit: true,
+        type: 'words',
+        mask: 'words',
         onSplit(self) {
-            return gsap.from(self.lines, {
-                duration: 0.5,
-                scrambleText: {
-                    text: "{original}", 
-                    chars: "lowerCase",
-                    revealDelay: 0.5,
-                    speed: 1
-                },
+            gsap.from(self.words,  {
+                duration: 0.2,
+                y: 100,
                 autoAlpha: 0,
-                stagger: 0.25
+                ease: 'power2.out',
+                stagger: 0.035
             })
         }
     });
 
-
-    // gsap.to('.intro__text', {
-    //     duration: 2, 
-    //     scrambleText: {
-    //         text: "{original}", 
-    //         chars: "lowerCase", 
-    //         revealDelay: 0.5, 
-    //         speed: 1, 
-    //         newClass: "intro__text"
+    // SplitText.create('.intro__text', {
+    //     type: 'lines',
+    //     mask: 'lines',
+    //     autoSplit: true,
+    //     onSplit(self) {
+    //         return gsap.from(self.lines, {
+    //             duration: 0.5,
+    //             scrambleText: {
+    //                 text: "{original}", 
+    //                 chars: "lowerCase",
+    //                 revealDelay: 0.5,
+    //                 speed: 1
+    //             },
+    //             autoAlpha: 0,
+    //             stagger: 0.25
+    //         })
     //     }
     // });
+
+
 
     tl.to('.intro__content',{
         opacity: 0,
