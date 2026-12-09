@@ -10,7 +10,46 @@
     <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono:ital@0;1&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Stack+Sans+Text:wght@200..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/src/style.css">
   </head>
-  <body>
+  
+  <body class="bg-white overflow-clip">
+    <section class="intro min-h-svh w-full z-40 text-white">
+      <div class="intro__content">
+        <h1 class="anim-title intro__title">
+          <span class="intro__sun">SUN</span>
+          <span class="intro__flowers">FLOWERS</span>
+        </h1>
+        <div class="intro__copy">
+          <p class="--text anim-text intro__text" delay="0.2">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+          </p>
+        </div>
+      </div>
+      <span class="intro__loading" aria-hidden="true">0%</span>
+      <div class="intro__gallery">
+        <div class="img_cover img_gauche">
+          <img 
+            src="/src/assets/img2.png" 
+            alt=""
+            class="img_intro"
+          >
+        </div>
+        <div class="img_cover img_centre">
+          <img 
+            src="/src/assets/img1.png" 
+            alt=""
+            class="img_intro"
+          >
+        </div>
+        <div class="img_cover img_droite">
+          <img 
+            src="/src/assets/img3.png" 
+            alt=""
+            class="img_intro"
+          >
+        </div>
+      </div>
+    </section>
+
     <header class="header fixed top-0 left-0 w-full z-50 text-white mix-blend-difference">
       <div class="-container py-10 s:py-16 flex justify-between items-center gap-x-[2rem]">
         <button class="uppercase cursor-pointer">Sunflowers</button>
@@ -84,6 +123,32 @@
         </div>
       </section>
     </main>
+
+      <section class="model relative min-h-[70vh] s:min-h-screen bg-white mb-100">
+        <canvas class="absolute size-full top-0 mix-blend-difference s:mt-0 -mt-100"></canvas>
+        <div class="-container -grid h-[70vh] s:h-screen pt-[5rem] s:pt-100 pb-container">
+          <div class="col-span-6 s:col-span-4 s:h-full flex flex-col justify-end s:justify-between">
+            <h2 class="h3 --text mb-16">Flowers</h2>
+            <p class="--text" delay="0.2">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>  
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer section">
+        <div class="-container -grid">
+          <div class="col-span-4">
+            <p class="h3 mb-16">Footer</p>
+          </div>
+          <div class="col-span-4">
+            <p class=""><span class="block">Kevin Moulin</span></p>
+            <p class="indent-[2rem]"><span class="block">4 places Lucien Tharradin,</span></p>
+            <p class="indent-[2rem]"><span class="block">25200 Montbeliard</span></p>
+            <p class="indent-[4rem]"><span class="block">flower@gmail.com</span></p>
+            <p class="indent-[4rem]"><span class="block">06 12 33 20 22</span></p>  
+          </div>
+        </div>
+      </footer>
+      
 
     <script type="module" src="/src/main.js"></script>
   </body>
