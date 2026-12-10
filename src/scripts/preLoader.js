@@ -35,19 +35,6 @@ export function preLoader(lenis){
             })
         }
     });
-    // SplitText.create('.intro__text', {
-    //     type: 'words',
-    //     mask: 'words',
-    //     onSplit(self) {
-    //         gsap.from(self.words,  {
-    //             duration: 0.2,
-    //             y: 100,
-    //             autoAlpha: 0,
-    //             ease: 'power2.out',
-    //             stagger: 0.035
-    //         })
-    //     }
-    // });
 
     SplitText.create('.intro__text', {
         type: 'lines',

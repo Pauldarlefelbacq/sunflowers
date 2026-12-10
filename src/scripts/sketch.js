@@ -88,7 +88,7 @@ export default class Sketch {
   }
 
   addModel() {
-    new GLTFLoader().load('/src/assets/model.glb', (gltf) => {
+    new GLTFLoader().load('/public/model.glb', (gltf) => {
       this.model = gltf.scene
       this.scene.add(this.model)
 
